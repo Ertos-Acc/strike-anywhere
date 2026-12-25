@@ -1,5 +1,8 @@
 # Strike Anywhere
 
+Made with one prompt to drain Claude usage. It is not meant to be a finished commercial product unless I decide to
+make it one.
+
 A single-player roguelike for the browser, on a phone or a computer. Fill a ten-slot stall with trade goods, haggle with
 merchants, merge and enchant your items, and win a duel every night before your box of twenty matches runs out.
 
